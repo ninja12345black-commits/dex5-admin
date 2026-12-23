@@ -1,6 +1,6 @@
 /* App shell cache only. API calls, config.json and anything cross-origin always go to the network. */
-const VERSION = "586fc75986";
-const SHELL = ["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./main-0kyjfpbm.js","./main-ksfapsb6.css"];
+const VERSION = "d0d5eddd33";
+const SHELL = ["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./main-xcf13zr7.js","./main-bqn7dz3v.css"];
 const CACHE = "dex5-shell-" + VERSION;
 
 self.addEventListener("install", (e) => {
