@@ -1,6 +1,6 @@
 /* App shell cache only. API calls, config.json and anything cross-origin always go to the network. A new build is a new VERSION: it installs behind the open page and takes over. */
-const VERSION = "349fe4dfb6";
-const SHELL = ["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./main-hj3wfpyq.js","./main-pqfbm2tk.css"];
+const VERSION = "ceb45158ac";
+const SHELL = ["./","./index.html","./cashtracker.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./main-1n2px7jw.js","./main-r59tj3me.css","./cashtracker-401qm7tt.js"];
 const CACHE = "dex5-shell-" + VERSION;
 
 self.addEventListener("install", (e) => {
@@ -15,10 +15,10 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET" || url.origin !== self.location.origin || url.pathname.endsWith("/config.json")) return;
   const rel = "./" + url.pathname.slice(new URL(self.registration.scope).pathname.length);
   if (req.mode === "navigate") {
-    // the app's own page comes from this version's cache, so it opens at once and always with the scripts that belong to it
-    const page = rel === "./" || rel === "./index.html";
+    // the app's own pages come from this version's cache, so they open at once and always with the scripts that belong to them
+    const page = rel === "./" ? "./index.html" : rel.endsWith(".html") && SHELL.includes(rel) ? rel : null;
     e.respondWith(page
-      ? caches.open(CACHE).then((c) => c.match("./index.html")).then((hit) => hit || fetch(req))
+      ? caches.open(CACHE).then((c) => c.match(page)).then((hit) => hit || fetch(req))
       : fetch(req).catch(() => caches.match("./index.html")));
     return;
   }
