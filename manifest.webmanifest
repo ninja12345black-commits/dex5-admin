@@ -1,6 +1,6 @@
 {
-  "name": "DEX5 Admin",
-  "short_name": "DEX5",
+  "name": "DEX5 OTR DAs",
+  "short_name": "DEX5 OTR DAs",
   "description": "Shortage and payments console for DEX5.",
   "start_url": "./",
   "scope": "./",
