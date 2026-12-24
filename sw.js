@@ -1,6 +1,6 @@
 /* App shell cache only. API calls, config.json and anything cross-origin always go to the network. A new build is a new VERSION: it installs behind the open page and takes over. */
-const VERSION = "ceb45158ac";
-const SHELL = ["./","./index.html","./cashtracker.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./main-1n2px7jw.js","./main-r59tj3me.css","./cashtracker-401qm7tt.js"];
+const VERSION = "8acf23a5ed";
+const SHELL = ["./","./index.html","./cashtracker.html","./manifest.webmanifest","./icon-192.png","./icon-512.png","./main-1n2px7jw.js","./main-r59tj3me.css","./cashtracker-1k3a98wj.js"];
 const CACHE = "dex5-shell-" + VERSION;
 
 self.addEventListener("install", (e) => {
