@@ -1,5 +1,5 @@
 /* App shell cache only. API calls, config.json and anything cross-origin always go to the network. A new build is a new VERSION: it installs behind the open page and takes over. */
-const VERSION = "64ea9f2511";
+const VERSION = "09f49b071f";
 const SHELL = ["./","./index.html","./cashtracker.html","./kpi.html","./manifest.webmanifest","./dex5-v2-192.png","./dex5-v2-512.png","./dex5-v2-32.png","./dex5-v2-apple-touch-180.png","./logo-mark-120.png","./logo-mark-160.png","./logo-mark-192.png","./logo-mark-240.png","./logo-mark-288.png","./logo-mark-40.png","./logo-mark-80.png","./logo-mark-96.png","./main-sr7v1p08.js","./main-3zncve09.css","./cashtracker-4r4pcap6.js","./kpi-50exenn8.js"];
 const CACHE = "dex5-shell-" + VERSION;
 
