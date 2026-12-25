@@ -1,6 +1,6 @@
 /* App shell cache only. API calls, config.json and anything cross-origin always go to the network. A new build is a new VERSION: it installs behind the open page and takes over. */
-const VERSION = "6a42556334";
-const SHELL = ["./","./index.html","./cashtracker.html","./kpi.html","./manifest.webmanifest","./dex5-v2-192.png","./dex5-v2-512.png","./dex5-v2-32.png","./dex5-v2-apple-touch-180.png","./logo-mark-120.png","./logo-mark-160.png","./logo-mark-192.png","./logo-mark-240.png","./logo-mark-288.png","./logo-mark-40.png","./logo-mark-80.png","./logo-mark-96.png","./main-hdct8ztg.js","./main-mv7e92q2.css","./cashtracker-4r4pcap6.js","./kpi-50exenn8.js"];
+const VERSION = "016cf03b01";
+const SHELL = ["./","./index.html","./cashtracker.html","./kpi.html","./manifest.webmanifest","./dex5-v2-192.png","./dex5-v2-512.png","./dex5-v2-32.png","./dex5-v2-apple-touch-180.png","./logo-mark-120.png","./logo-mark-160.png","./logo-mark-192.png","./logo-mark-240.png","./logo-mark-288.png","./logo-mark-40.png","./logo-mark-80.png","./logo-mark-96.png","./main-7jn871qm.js","./main-a5j4jgh5.css","./cashtracker-4r4pcap6.js","./kpi-50exenn8.js"];
 const CACHE = "dex5-shell-" + VERSION;
 
 self.addEventListener("install", (e) => {
